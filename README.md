@@ -1,11 +1,7 @@
 # SelfCore Runtime
 
-Технический репозиторий проекта **SelfCore** — персонального AI-оркестратора.
+Technical repository for the SelfCore project — a personal AI orchestrator.
 
-Здесь нет исходного кода. Репозиторий служит одной цели: хранить собранные
-поставки серверного рантайма, которые официальный клиент SelfCore
-скачивает и разворачивает автоматически.
+The repository serves one purpose: to store compiled server runtime builds that the official SelfCore client automatically downloads and deploys.
 
-Разработка ведётся в отдельном закрытом репозитории.
-
-Лицензия — проприетарная, все права защищены. См. [LICENSE](LICENSE).
+The license is proprietary, all rights reserved. See. [LICENSE](LICENSE).
