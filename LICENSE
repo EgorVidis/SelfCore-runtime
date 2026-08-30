@@ -1,0 +1,44 @@
+SelfCore Runtime — Proprietary License
+All Rights Reserved
+
+Copyright (c) 2026 Egor Vidis. All rights reserved.
+
+This repository and every file distributed through it — including, without
+limitation, the release archives and their contents (compiled binaries,
+bundled and obfuscated JavaScript, static assets, and configuration
+templates) — are the exclusive property of the copyright holder and are
+protected by copyright and other intellectual-property laws.
+
+NO LICENSE IS GRANTED.
+
+No right or license, express or implied, is granted to any person or entity.
+In particular, you MAY NOT, in whole or in part:
+
+  1. use, run, or execute the software or any of its components for any
+     purpose;
+  2. copy, reproduce, store, or archive it;
+  3. distribute, publish, sublicense, sell, rent, lease, or otherwise make
+     it available to any third party;
+  4. modify, adapt, translate, or create derivative works from it;
+  5. reverse engineer, decompile, disassemble, deobfuscate, or otherwise
+     attempt to derive source code, structure, or ideas from it, except and
+     only to the extent this prohibition is unenforceable under applicable
+     mandatory law;
+  6. remove, obscure, or alter this notice or any proprietary marking.
+
+The only permitted use of the release artifacts is the automatic download and
+installation performed by the official SelfCore client on infrastructure the
+end user controls, strictly as part of operating a lawfully obtained copy of
+SelfCore. This permission is limited, revocable, and extends to no other use.
+
+This repository is a technical distribution point only. It contains no source
+code. Absence of a restriction here does not imply a grant elsewhere.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF,
+OR IN CONNECTION WITH THE SOFTWARE OR ITS USE OR OTHER DEALINGS.
+
+For any permission beyond the above, contact the copyright holder in writing.
